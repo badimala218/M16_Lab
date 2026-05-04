@@ -12,7 +12,7 @@ export default function Contents() {
             <Route path="/reports" element={<EmployeeReport/>}/>
             <Route path="/" element={<Navigate replace to="/employees"/>}/>
             <Route path="*" element={<NotFound/>}/>
-            <Route path="edit/:id" element={<EmployeeEdit/>}/>
+            <Route path="/edit/:id" element={<EmployeeEdit/>}/>
         </Routes>
     )
 }

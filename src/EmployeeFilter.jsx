@@ -9,7 +9,7 @@ export default function EmployeeFilter() {
             <select onChange={(e) => navigate(
                     e.target.value ? 
                     `/employees?employed=${e.target.value}` : 
-                    '/employees'
+                    `/employees`
                 )}>
                 <option value="">All</option>
                 <option value="true">Employed</option>
