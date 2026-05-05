@@ -48,7 +48,7 @@ function EmployeeRow(props) {
     }
     return (
         <tr>
-            <td><Link to={`/#/edit/${props.employee._id}`}>Edit</Link></td>
+            <td><Link to={`/edit/${props.employee._id}`}>Edit</Link></td>
             <td>{props.employee.name}</td>
             <td>{props.employee.extension}</td>
             <td>{props.employee.email}</td>
