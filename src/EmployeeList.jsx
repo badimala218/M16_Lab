@@ -1,5 +1,5 @@
 import React from 'react'
-import { Badge, Button } from 'react-bootstrap'
+import { Badge, Button, Table } from 'react-bootstrap'
 import EmployeeFilter from './EmployeeFilter.jsx'
 import EmployeeAdd from './EmployeeAdd.jsx'
 import {useLocation, Link} from 'react-router-dom'
@@ -23,7 +23,7 @@ function EmployeeTable(props) {
             deleteEmployee={props.deleteEmployee}/>
     )
     return (
-        <table className="bordered-table">
+        <Table striped size="sm">
             <thead>
                 <tr>
                     <th>Name</th>
@@ -38,7 +38,7 @@ function EmployeeTable(props) {
             <tbody>
                 {employeeRows}
             </tbody>
-        </table>
+        </Table>
     )
 }
 
@@ -109,7 +109,6 @@ export default class EmployeeList extends React.Component {
     render() {
         return (
             <React.Fragment>
-                <h1><Badge bg="secondary">{this.state.employees.length}</Badge>Employee Management App</h1>
                 <EmployeeFilter/>
                 <hr/>
                 <EmployeeTable employees={this.state.employees} deleteEmployee={this.deleteEmployee}/>
