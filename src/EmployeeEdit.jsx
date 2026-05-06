@@ -1,4 +1,5 @@
 import React from 'react'
+import { Button } from 'react-bootstrap'
 import {useParams} from 'react-router-dom'
 
 export default class EmployeeEdit extends React.Component {
@@ -76,8 +77,7 @@ export default class EmployeeEdit extends React.Component {
                 Currently Employed?<br/>
                 <input type="checkbox" name="currentlyEmployed" 
                     defaultChecked={this.state.employee.currentlyEmployed}/><br/>
-                <br/><br/>
-                <input type="submit" value="Update"></input>
+                <Button type="submit" variant="primary" size="sm" className="mt-3">Update Employee</Button>
                 <p id="message"></p>
             </form>
         )
