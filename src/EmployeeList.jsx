@@ -30,20 +30,20 @@ function EmployeeTable(props) {
             <Card.Body>
                 <Card.Text>
                     <Table striped size="sm">
-                    <thead>
-                        <tr>
-                            <th>Name</th>
-                            <th>Ext</th>
-                            <th>Email</th>
-                            <th>Title</th>
-                            <th>Date</th>
-                            <th>Currently Employed?</th>
-                            <th></th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {employeeRows}
-                    </tbody>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Ext</th>
+                                <th>Email</th>
+                                <th>Title</th>
+                                <th>Date</th>
+                                <th>Currently Employed?</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {employeeRows}
+                        </tbody>
                     </Table>
                 </Card.Text>
             </Card.Body>
@@ -118,11 +118,11 @@ export default class EmployeeList extends React.Component {
     render() {
         return (
             <React.Fragment>
+                <EmployeeAdd createEmployee={this.createEmployee}/>
                 <EmployeeFilter/>
                 <hr/>
                 <EmployeeTable employees={this.state.employees} deleteEmployee={this.deleteEmployee}/>
                 <hr/>
-                <EmployeeAdd createEmployee={this.createEmployee}/>
             </React.Fragment>
         )
     }
